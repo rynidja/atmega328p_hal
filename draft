@@ -1,0 +1,44 @@
+TODO
+=====================
+[x] gpio
+[x] exti
+[] timer & pwm
+
+[] power
+[] pcint
+[] i2c
+[] spi
+[] uart
+
+
+NAMING CONV
+====================
+pins(Pxn) GPIO_PORTx, (1 << n)
+exti EXTIn
+
+
+
+
+
+prototypes
+=============================
+timer_reset_prescaler 0 & 1
+timer_freeze 0 & 1
+timer_unfreeze 0 & 1
+
+
+values: ocra ocrb
+
+tc_get_value()
+tc_set_value()
+
+tc_setup()
+
+tc_enable_interrupt()
+
+timer_get_compareA
+timer_set_compareA
+
+timer_get_compareB
+timer_set_compareB
+
